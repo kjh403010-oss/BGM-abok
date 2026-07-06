@@ -1,0 +1,6 @@
+{
+  "name": "게임 BGM 탐구 보고서",
+  "description": "게임의 BGM은 게임에 영향을 끼칠까? - 겜창부 탐구 보고서",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
